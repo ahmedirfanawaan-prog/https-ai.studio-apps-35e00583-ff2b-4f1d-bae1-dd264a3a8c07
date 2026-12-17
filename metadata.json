@@ -1,0 +1,6 @@
+{
+  "name": "Awan Legacy Cattle Farm",
+  "description": "FBR-registered dairy farm offering fresh pure farm milk at PKR 300 per liter with daily 9:00 AM home delivery. Order directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
